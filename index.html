@@ -87,6 +87,19 @@
     text-wrap: balance;
   }
 
+  .faq p em { font-style: italic; }
+
+  .faq p a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-decoration-color: var(--muted);
+    text-underline-offset: 0.16em;
+    transition: text-decoration-color 0.2s ease;
+  }
+
+  .faq p a:hover { text-decoration-color: var(--ink); }
+
   footer {
     margin-top: clamp(4rem, 12vh, 8rem);
     font-size: 0.8rem;
@@ -119,6 +132,11 @@
     <section>
       <h2>Does it help if I spam &ldquo;Linux when?&rdquo;</h2>
       <p>It works. Just in the other direction.</p>
+    </section>
+
+    <section>
+      <h2>How can I make it happen sooner?</h2>
+      <p>Support development for Linux by <a href="https://blickeditor.com/pricing"><em>buying a licence</em></a>.</p>
     </section>
   </div>
 
